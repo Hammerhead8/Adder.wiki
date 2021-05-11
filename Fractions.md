@@ -76,3 +76,45 @@ This simplifies 'f' to its lowest form. This is done by finding the greatest com
 `long int calcGCD (long int a, long int b)`
 
 This is not called directly by the user but instead is called by `simplify`. It implements the Euclidean Algorithm for calculating the GCD when simplifying fractions.
+
+# Example
+A simple example program is shown below. It takes two fractions, '2/3' and '123/457' and finds their sum.
+```
+#include "fractions.h"
+
+int
+main ()
+{
+    adder_fraction *a;
+    adder_fraction *b;
+    adder_fraction *res;
+
+    a = newFraction (2, 3);
+    if (a == NULL) {
+        return -1;
+    }
+
+    b = newFraction (123, 457);
+    if (b == NULL) {
+        deleteFraction (a);
+        return -1;
+    }
+
+    res = newFraction (1, 1);
+    if (res == NULL) {
+        deleteFraction (a);
+        deleteFraction (b);
+        return -1;
+    }
+
+    addFractions (res, a, b);
+    printFraction (res);
+
+    deleteFraction (a);
+    deleteFraction (b);
+    deleteFraction (res);
+
+    return 0;
+}
+```
+This should print '1283/1371' as the result.
