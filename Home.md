@@ -1,0 +1,1 @@
+This wiki will provide information about using Adder as well as information about the algorithms contained in Adder. The wiki is a work in progress and additions will be slow, so patience is requested.
