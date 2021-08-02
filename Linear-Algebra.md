@@ -9,7 +9,7 @@ Calculate the norm of a vector. This is equivalent to calculating the square roo
 
 `double matrixNorm (Matrix *M)`
 
-Calculate the norm of a matrix. In general, this can be done by calculating $\sqrt{trace(M^T * M)}$, since any matrix multiplied by its transpose is a square matrix. Here it is done using the LAPACKE_dlange routine.
+Calculate the norm of a matrix. In general, this can be done by calculating $\sqrt{trace(M' * M)}$, since any matrix multiplied by its transpose is a square matrix. Here it is done using the LAPACKE_dlange routine.
 
 ## Matrix Decompositions and Eigenvalues
 `Matrix * qr (Matrix *m)`
