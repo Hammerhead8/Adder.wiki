@@ -1,6 +1,6 @@
 # Guidelines
 The following coding standard is to be used for this project:
-* Variable names:  `variable_name`
+* Type names:  `type_name`
 * Function names:  `functionName ()`. Note the space between the function name and the parentheses.
 * enum style:  name style is CamelCase, and member style is `MEMBER_NAME`.
 * Use curly braces for every loop and conditional statement, even if it contains only one line.
